@@ -41,8 +41,10 @@ export interface Translations {
     videoTag: string;
     playlistTag: string;
     categories: {
+      noHit: string;
       challenges: string;
       reviews: string;
+      guides: string;
     };
   };
   socials: {
@@ -139,8 +141,10 @@ export const translations: Record<Language, Translations> = {
       videoTag: "Vidéo",
       playlistTag: "Playlist",
       categories: {
+        noHit: "No-Hit",
         challenges: "Challenges",
         reviews: "Avis",
+        guides: "Guides",
       },
     },
     socials: {
@@ -240,8 +244,10 @@ export const translations: Record<Language, Translations> = {
       videoTag: "Video",
       playlistTag: "Playlist",
       categories: {
+        noHit: "No-Hit",
         challenges: "Challenges",
         reviews: "Reviews",
+        guides: "Guides",
       },
     },
     socials: {
@@ -341,8 +347,10 @@ export const translations: Record<Language, Translations> = {
       videoTag: "Vídeo",
       playlistTag: "Lista de reproducción",
       categories: {
+        noHit: "No-Hit",
         challenges: "Desafíos",
         reviews: "Reseñas",
+        guides: "Guías",
       },
     },
     socials: {

@@ -270,13 +270,28 @@
 }
 
 .content-link-date {
+  display: inline-block;
+  width: fit-content;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  background: rgba(212, 175, 55, 0.2);
+  color: #d4af37;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.content-link-description {
   color: #b0b0b0;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.5;
   margin: 0;
 }
 
 .content-link-tag {
-  display: inline-block;
+  display: none;
   padding: 0.25rem 0.75rem;
   border-radius: 4px;
   font-size: 0.8rem;
