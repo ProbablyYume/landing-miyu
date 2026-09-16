@@ -25,6 +25,8 @@ const TWITCH_URL = "https://www.twitch.tv/miyuvalkyrie";
 const KICK_URL = "https://kick.com/miyuvalkyrie";
 const TWITCH_EMBED_SCRIPT_URL = "https://player.twitch.tv/js/embed/v1.js";
 const TWITCH_PROBE_INTERVAL = 120000;
+// Temporary performance test: restore to true to re-enable the hero background video.
+const ENABLE_HERO_VIDEO = false;
 
 let twitchScriptPromise: Promise<void> | null = null;
 
@@ -180,6 +182,8 @@ export default function Hero() {
   }, [showLiveEmbed]);
 
   useEffect(() => {
+    if (!ENABLE_HERO_VIDEO) return;
+
     const video = videoRef.current;
     if (!video) return;
 
@@ -198,17 +202,19 @@ export default function Hero() {
       id="hero"
       className={`hero-section${showLiveEmbed ? " hero-section-live" : ""}${isLive ? " hero-has-live" : ""}`}
     >
-      <div className="hero-video-container">
-        <video
-          ref={videoRef}
-          src={videoSrc}
-          className="hero-video"
-          autoPlay
-          loop
-          muted
-          playsInline
-        />
-      </div>
+      {ENABLE_HERO_VIDEO && (
+        <div className="hero-video-container">
+          <video
+            ref={videoRef}
+            src={videoSrc}
+            className="hero-video"
+            autoPlay
+            loop
+            muted
+            playsInline
+          />
+        </div>
+      )}
 
       <div
         key={probeKey}

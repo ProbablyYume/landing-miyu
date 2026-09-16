@@ -6,12 +6,13 @@ import '../styles/otherContentV2.css';
 export interface ContentLink {
   title: string | { fr: string; en: string; es: string };
   url: string;
-  date: string;
+  date?: string;
+  description?: string | { fr: string; en: string; es: string };
   type: 'video' | 'playlist';
 }
 
 export interface ContentCategory {
-  name: string;
+  name: 'noHit' | 'challenges' | 'reviews' | 'guides';
   links: ContentLink[];
 }
 
@@ -155,13 +156,7 @@ export default function OtherContentV2({ games }: OtherContentV2Props) {
                     className="game-content"
                   >
                     {game.categories.map((category, categoryIndex) => {
-                      const categoryName = category.name === 'No-Hit' 
-                        ? category.name 
-                        : category.name === 'Challenges' 
-                          ? t.otherContent.categories.challenges
-                          : category.name === 'Reviews'
-                            ? t.otherContent.categories.reviews
-                            : category.name;
+                      const categoryName = t.otherContent.categories[category.name];
                       
                       return (
                       <div key={categoryIndex} className="content-category">
@@ -175,6 +170,9 @@ export default function OtherContentV2({ games }: OtherContentV2Props) {
                           const videoId = getYouTubeVideoId(link.url);
                           const thumbnailUrl = videoId ? `https://img.youtube.com/vi/${videoId}/mqdefault.jpg` : '';
                           const linkTitle = typeof link.title === 'string' ? link.title : link.title[language];
+                          const linkDescription = typeof link.description === 'string'
+                            ? link.description
+                            : link.description?.[language];
                           
                           // Debug: log the video ID and thumbnail URL
                           if (import.meta.env.DEV) {
@@ -223,7 +221,12 @@ export default function OtherContentV2({ games }: OtherContentV2Props) {
                               </div>
                               <div className="content-link-info">
                                 <h5 className="content-link-title">{linkTitle}</h5>
-                                <p className="content-link-date">{formatDate(link.date, language)}</p>
+                                {link.date && (
+                                  <p className="content-link-date">{formatDate(link.date, language)}</p>
+                                )}
+                                {linkDescription && (
+                                  <p className="content-link-description">{linkDescription}</p>
+                                )}
                                 <span className={`content-link-tag ${link.type}`}>
                                   {link.type === 'video' ? t.otherContent.videoTag : t.otherContent.playlistTag}
                                 </span>
