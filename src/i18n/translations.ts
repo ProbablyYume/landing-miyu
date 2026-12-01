@@ -27,6 +27,48 @@ export interface Translations {
     nextChallenge: string;
     nextNoHit: string;
   };
+  charityStream: {
+    sectionTitle: string;
+    foundationTitle: string;
+    foundationDescription: string;
+    motto: string;
+    mottoMeaning: string;
+    foundationClosing: string;
+    areasTitle: string;
+    outreachTitle: string;
+    outreachDescription: string;
+    educationTitle: string;
+    educationDescription: string;
+    actionTitle: string;
+    actionDescription: string;
+    preventionTitle: string;
+    preventionDescription: string;
+    preventionPoints: string[];
+    preventionClosing: string;
+    eventTitle: string;
+    eventDescription: string;
+    campaignPeriodLabel: string;
+    campaignPeriod: string;
+    streamDateLabel: string;
+    streamDate: string;
+    streamTimeLabel: string;
+    streamTime: string;
+    streamGameLabel: string;
+    streamGame: string;
+    streamPlatformsLabel: string;
+    streamDescription: string;
+    specialActivities: string;
+    goalLabel: string;
+    goal: string;
+    supportTitle: string;
+    supportDescription: string;
+    supportWays: string[];
+    donationButton: string;
+    crowdControlButton: string;
+    twitchButton: string;
+    youtubeButton: string;
+    imageAlt: string;
+  };
   about: {
     sectionTitle: string;
     description: string;
@@ -61,6 +103,7 @@ export interface Translations {
   footer: {
     home: string;
     currentChallenge: string;
+    charityStream: string;
     about: string;
     shop: string;
     otherContent: string;
@@ -95,6 +138,11 @@ export interface Translations {
       title: string;
       description: string;
     };
+    fundraising: {
+      title: string;
+      description: string;
+      feesLink: string;
+    };
   };
 }
 
@@ -126,6 +174,48 @@ export const translations: Record<Language, Translations> = {
       nextChallenge:
         "Prochain Challenge : Dark Souls 2 - All Bosses (42) Level One - Club Only",
       nextNoHit: "Prochain No-Hit : Dark Souls Any% RL1",
+    },
+    charityStream: {
+      sectionTitle: "Stream caritatif : Hope For The Day",
+      foundationTitle: "Qui est Hope For The Day ?",
+      foundationDescription: "Hope For The Day® (H.F.T.D.) est une organisation à but non lucratif fondée à Chicago, aux États-Unis. Elle encourage les conversations autour de la prévention proactive du suicide et de l'éducation en santé mentale. Sa mission est de briser le silence lié à la stigmatisation, de faire connaître les ressources disponibles et de donner à chacun des outils pour repérer les signes d'alerte et intervenir tôt.",
+      motto: "IT'S OK NOT TO BE OK®",
+      mottoMeaning: "C'est OK de ne pas aller bien.",
+      foundationClosing: "Parler de santé mentale ne devrait pas être tabou. Il n'est pas nécessaire d'attendre qu'une personne traverse une crise pour engager la conversation.",
+      areasTitle: "Les actions de Hope For The Day",
+      outreachTitle: "Outreach — Sensibilisation",
+      outreachDescription: "L'organisation rend visibles les informations et les ressources en santé mentale, et fait vivre ces conversations dans des communautés et des lieux variés.",
+      educationTitle: "Education — Éducation",
+      educationDescription: "Ses programmes aident à reconnaître tôt les difficultés liées à la santé mentale, à comprendre la stigmatisation et à soutenir les autres. Ils s'appuient sur des expériences vécues et sur les conseils d'un comité clinique.",
+      actionTitle: "Action — Engagement",
+      actionDescription: "Hope For The Day encourage les personnes et les communautés à créer des environnements où parler de santé mentale est plus simple, accessible et sans préjugés.",
+      preventionTitle: "Que signifie la prévention proactive du suicide ?",
+      preventionDescription: "C'est parler de santé mentale avant qu'une situation ne devienne une crise. Le silence et la stigmatisation peuvent empêcher une personne d'exprimer ce qu'elle vit ou de demander du soutien. C'est pourquoi il est important de :",
+      preventionPoints: ["Parler ouvertement de santé mentale.", "Écouter sans juger.", "Repérer quand une personne pourrait avoir besoin de soutien.", "Partager des ressources et des informations.", "Créer des espaces où chacun peut s'exprimer sans craindre la stigmatisation."],
+      preventionClosing: "Demander de l'aide n'est pas une faiblesse, et une écoute attentive peut faire la différence.",
+      eventTitle: "Race to Hope 2026 — Ma participation",
+      eventDescription: "J'ai rejoint Race to Hope 2026, une campagne caritative menée avec la communauté du speedrun pour soutenir Hope For The Day. (Je suis la seule à faire des No-Hit 😅)",
+      campaignPeriodLabel: "Période de la campagne",
+      campaignPeriod: "Du 23 novembre au 7 décembre 2026",
+      streamDateLabel: "Stream caritatif",
+      streamDate: "2 décembre 2026",
+      streamTimeLabel: "Horaire",
+      streamTime: "19 h 30 – 00 h 30 (heure de Colombie)",
+      streamGameLabel: "Jeu",
+      streamGame: "Elden Ring Any% No-Hit",
+      streamPlatformsLabel: "Plateformes",
+      streamDescription: "Pendant le stream, j'utiliserai Crowd Control, un logiciel qui permettra à la communauté d'influencer ma partie grâce à différents effets déclenchés par les interactions et les dons.",
+      specialActivities: "Des objectifs spéciaux et des giveaways viendront remercier toutes les personnes qui participeront.",
+      goalLabel: "Objectif initial de collecte",
+      goal: "300 USD",
+      supportTitle: "Comment participer ?",
+      supportDescription: "Chaque contribution aide à financer les programmes d'éducation en santé mentale, de prévention proactive du suicide et de diffusion des ressources de Hope For The Day. Vous pouvez :",
+      supportWays: ["Faire un don sur Tiltify, depuis le panneau de ma chaîne ou avec la commande !donacion.", "Participer aux interactions Crowd Control pendant le stream.", "Partager la campagne autour de vous.", "Être présent·e pendant le direct.", "Aider à faire connaître l'importance de parler de santé mentale."],
+      donationButton: "Faire un don sur Tiltify",
+      crowdControlButton: "Découvrir Crowd Control",
+      twitchButton: "Suivre sur Twitch",
+      youtubeButton: "Suivre sur YouTube",
+      imageAlt: "Visuel du stream caritatif Hope For The Day — cliquer pour faire un don",
     },
     about: {
       sectionTitle: "Qui suis-je",
@@ -163,6 +253,7 @@ export const translations: Record<Language, Translations> = {
     footer: {
       home: "Accueil",
       currentChallenge: "Challenge en cours",
+      charityStream: "Stream caritatif",
       about: "Qui suis-je",
       shop: "Boutique",
       otherContent: "Mes autres contenus",
@@ -201,6 +292,12 @@ export const translations: Record<Language, Translations> = {
         description:
           "Le site n'a aucune vocation commerciale. Aucun produit ou service n'est vendu, directement ou indirectement.",
       },
+      fundraising: {
+        title: "Dons et collecte caritative",
+        description:
+          "Les dons effectués via les liens Tiltify de ce site pour la campagne Race to Hope 2026 sont destinés à Hope For The Day et acheminés par Tiltify directement vers le compte de paiement de l'association. Ils ne transitent pas par ce site : l'éditeur et la responsable de publication ne reçoivent ni ne conservent aucune part des dons. Le montant net reçu par l'association peut toutefois être inférieur au montant donné si des frais de traitement du paiement ou de plateforme s'appliquent, selon les modalités de Tiltify et du prestataire de paiement. Les frais et les options de prise en charge éventuelles sont indiqués dans le parcours de don.",
+        feesLink: "Consulter les frais et modalités sur Tiltify",
+      },
     },
   },
   en: {
@@ -230,6 +327,48 @@ export const translations: Record<Language, Translations> = {
       nextChallenge:
         "Next Challenge: Dark Souls 2 - All Bosses (42) Level One - Club Only",
       nextNoHit: "Next No-Hit: Dark Souls Any% RL1",
+    },
+    charityStream: {
+      sectionTitle: "Charity Stream: Hope For The Day",
+      foundationTitle: "Who is Hope For The Day?",
+      foundationDescription: "Hope For The Day® (H.F.T.D.) is a nonprofit organization founded in Chicago, USA. It promotes conversations about proactive suicide prevention and mental health education. Its mission is to break the silence surrounding mental health stigma, make available resources easier to find, and give people tools to recognize warning signs and step in early.",
+      motto: "IT'S OK NOT TO BE OK®",
+      mottoMeaning: "",
+      foundationClosing: "Talking about mental health should not be taboo. We do not have to wait for someone to reach a crisis before starting a conversation.",
+      areasTitle: "What Hope For The Day does",
+      outreachTitle: "Outreach",
+      outreachDescription: "The organization raises awareness of mental health information and resources, bringing these conversations into different communities and spaces.",
+      educationTitle: "Education",
+      educationDescription: "Its educational programs help people recognize mental health challenges early, understand stigma, and learn how to support others. They are informed by lived experience and guided by a clinical advisory board.",
+      actionTitle: "Action",
+      actionDescription: "Hope For The Day encourages people and communities to create environments where talking about mental health is easier, more accessible, and free from judgment.",
+      preventionTitle: "What does proactive suicide prevention mean?",
+      preventionDescription: "It means talking about mental health before a situation becomes a crisis. Silence and stigma can make it harder for people to share what they are experiencing or seek support. That is why it is important to:",
+      preventionPoints: ["Talk openly about mental health.", "Listen without judgment.", "Recognize when someone may need support.", "Share resources and information.", "Create spaces where people can speak without fear of stigma."],
+      preventionClosing: "Asking for help is not a weakness, and listening can make a difference.",
+      eventTitle: "Race to Hope 2026 — My participation",
+      eventDescription: "I joined Race to Hope 2026, a charity campaign in collaboration with the speedrunning community to support Hope For The Day. (I'm the only one doing No-Hits 😅)",
+      campaignPeriodLabel: "Campaign period",
+      campaignPeriod: "November 23 – December 7, 2026",
+      streamDateLabel: "Charity stream",
+      streamDate: "December 2, 2026",
+      streamTimeLabel: "Time",
+      streamTime: "7:30 PM – 12:30 AM (Colombia time)",
+      streamGameLabel: "Game",
+      streamGame: "Elden Ring Any% No-Hit",
+      streamPlatformsLabel: "Platforms",
+      streamDescription: "During the stream, I will use Crowd Control, software that lets the community influence my run with different effects triggered by interactions and donations.",
+      specialActivities: "Special goals and giveaways will thank everyone who takes part.",
+      goalLabel: "Initial fundraising goal",
+      goal: "USD 300",
+      supportTitle: "How can you take part?",
+      supportDescription: "Every contribution helps fund Hope For The Day's mental health education, proactive suicide prevention, and resource distribution programs. You can:",
+      supportWays: ["Donate through Tiltify, using my channel panel or the !donacion command.", "Join the Crowd Control interactions during the stream.", "Share the campaign with others.", "Join me during the live stream.", "Help raise awareness about the importance of talking about mental health."],
+      donationButton: "Donate on Tiltify",
+      crowdControlButton: "Explore Crowd Control",
+      twitchButton: "Watch on Twitch",
+      youtubeButton: "Watch on YouTube",
+      imageAlt: "Hope For The Day charity stream artwork — click to donate",
     },
     about: {
       sectionTitle: "About Me",
@@ -267,6 +406,7 @@ export const translations: Record<Language, Translations> = {
     footer: {
       home: "Home",
       currentChallenge: "Current Challenge",
+      charityStream: "Charity Stream",
       about: "About Me",
       shop: "Shop",
       otherContent: "My other content",
@@ -305,6 +445,12 @@ export const translations: Record<Language, Translations> = {
         description:
           "The site has no commercial purpose. No products or services are sold, directly or indirectly.",
       },
+      fundraising: {
+        title: "Donations and charitable fundraising",
+        description:
+          "Donations made through the Tiltify links on this site for the Race to Hope 2026 campaign are intended for Hope For The Day and are routed by Tiltify directly to the charity's payment account. They do not pass through this website: neither the site editor nor the publisher receives or retains any part of the donations. The net amount received by the charity may be lower than the amount donated if payment-processing or platform fees apply, depending on Tiltify's and the payment provider's terms. Applicable fees and any options to cover them are shown during the donation process.",
+        feesLink: "View Tiltify's fees and terms",
+      },
     },
   },
   es: {
@@ -334,6 +480,48 @@ export const translations: Record<Language, Translations> = {
       nextChallenge:
         "Próximo Desafío: Dark Souls 2 - All Bosses + DLC(42) Level One - Club Only",
       nextNoHit: "Próximo No-Hit: Dark Souls Any% RL1",
+    },
+    charityStream: {
+      sectionTitle: "Stream benéfico: Hope For The Day",
+      foundationTitle: "¿Quiénes son Hope For The Day?",
+      foundationDescription: "Hope For The Day® (H.F.T.D.) es una organización sin fines de lucro fundada en Chicago, Estados Unidos. Promueve conversaciones sobre la prevención proactiva del suicidio y la educación en salud mental. Su misión es romper el silencio que rodea al estigma, dar visibilidad a los recursos disponibles y ofrecer herramientas para reconocer señales de alerta e intervenir a tiempo.",
+      motto: "IT'S OK NOT TO BE OK®",
+      mottoMeaning: "Está bien no estar bien.",
+      foundationClosing: "Hablar de salud mental no debería ser un tabú. No tenemos que esperar a que alguien atraviese una crisis para iniciar una conversación.",
+      areasTitle: "¿Qué hace Hope For The Day?",
+      outreachTitle: "Outreach — Divulgación",
+      outreachDescription: "La organización da visibilidad a la información y los recursos de salud mental, acercando estas conversaciones a distintas comunidades y espacios.",
+      educationTitle: "Education — Educación",
+      educationDescription: "Sus programas educativos ayudan a reconocer pronto los desafíos relacionados con la salud mental, comprender el estigma y aprender a apoyar a otras personas. Se inspiran en experiencias vividas y cuentan con el respaldo de un consejo asesor clínico.",
+      actionTitle: "Action — Acción",
+      actionDescription: "Hope For The Day promueve la participación de personas y comunidades para crear entornos donde hablar de salud mental sea más fácil, accesible y libre de prejuicios.",
+      preventionTitle: "¿Qué significa la prevención proactiva del suicidio?",
+      preventionDescription: "Significa hablar de salud mental antes de que una situación se convierta en una crisis. El silencio y el estigma pueden dificultar que alguien exprese lo que está viviendo o busque apoyo. Por eso es importante:",
+      preventionPoints: ["Hablar abiertamente sobre salud mental.", "Escuchar sin juzgar.", "Reconocer cuándo alguien puede necesitar apoyo.", "Compartir recursos e información.", "Crear espacios donde las personas puedan expresarse sin miedo al estigma."],
+      preventionClosing: "Pedir ayuda no es una debilidad, y escuchar también puede marcar la diferencia.",
+      eventTitle: "Race to Hope 2026 — Mi participación",
+      eventDescription: "Me uní a Race to Hope 2026, una campaña benéfica en colaboración con la comunidad de speedrunning para apoyar a Hope For The Day. (Soy la única que hace No-Hits 😅)",
+      campaignPeriodLabel: "Periodo de la campaña",
+      campaignPeriod: "Del 23 de noviembre al 7 de diciembre de 2026",
+      streamDateLabel: "Stream benéfico",
+      streamDate: "2 de diciembre de 2026",
+      streamTimeLabel: "Horario",
+      streamTime: "7:30 PM – 12:30 AM (hora de Colombia)",
+      streamGameLabel: "Juego",
+      streamGame: "Elden Ring Any% No-Hit",
+      streamPlatformsLabel: "Plataformas",
+      streamDescription: "Durante el stream utilizaré Crowd Control, un software que permitirá a la comunidad influir en mi partida con distintos efectos activados por las interacciones y las donaciones.",
+      specialActivities: "También habrá objetivos especiales y giveaways para agradecer el apoyo de quienes participen.",
+      goalLabel: "Meta inicial de recaudación",
+      goal: "300 USD",
+      supportTitle: "¿Cómo puedes participar?",
+      supportDescription: "Cada contribución ayuda a financiar los programas de educación en salud mental, prevención proactiva del suicidio y distribución de recursos de Hope For The Day. Puedes:",
+      supportWays: ["Donar a través de Tiltify, desde el panel de mi canal o con el comando !donacion.", "Participar en las interacciones de Crowd Control durante el stream.", "Compartir la campaña con otras personas.", "Acompañarme durante el directo.", "Ayudar a visibilizar la importancia de hablar sobre salud mental."],
+      donationButton: "Donar en Tiltify",
+      crowdControlButton: "Conocer Crowd Control",
+      twitchButton: "Ver en Twitch",
+      youtubeButton: "Ver en YouTube",
+      imageAlt: "Imagen del stream benéfico Hope For The Day — pulsa para donar",
     },
     about: {
       sectionTitle: "Quién soy",
@@ -371,6 +559,7 @@ export const translations: Record<Language, Translations> = {
     footer: {
       home: "Inicio",
       currentChallenge: "Desafío actual",
+      charityStream: "Stream benéfico",
       about: "Quién soy",
       shop: "Tienda",
       otherContent: "Mi otro contenido",
@@ -408,6 +597,12 @@ export const translations: Record<Language, Translations> = {
         title: "Actividad comercial",
         description:
           "El sitio no tiene ningún propósito comercial. No se venden productos o servicios, directa o indirectamente.",
+      },
+      fundraising: {
+        title: "Donaciones y recaudación benéfica",
+        description:
+          "Las donaciones realizadas a través de los enlaces de Tiltify de este sitio para la campaña Race to Hope 2026 están destinadas a Hope For The Day y Tiltify las dirige directamente a la cuenta de pago de la organización. No pasan por este sitio: ni el editor del sitio ni la responsable de la publicación reciben o conservan parte alguna de las donaciones. El importe neto recibido por la organización puede ser inferior al importe donado si se aplican comisiones de procesamiento de pago o de la plataforma, según las condiciones de Tiltify y del proveedor de pago. Las comisiones aplicables y las opciones disponibles para cubrirlas se muestran durante el proceso de donación.",
+        feesLink: "Consultar las comisiones y condiciones de Tiltify",
       },
     },
   },

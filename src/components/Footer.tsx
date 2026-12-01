@@ -20,6 +20,7 @@ export default function Footer() {
     { id: 'hero', key: 'home' as const },
     { id: 'about', key: 'about' as const },
     { id: 'current-challenge', key: 'currentChallenge' as const },
+    { id: 'charity-stream', key: 'charityStream' as const },
     { id: 'shop', key: 'shop' as const },
     { id: 'other-content', key: 'otherContent' as const },
   ];
@@ -130,6 +131,21 @@ export default function Footer() {
               <section className="legal-section">
                 <h3 className="legal-section-title">{t.legalNotice.commercial.title}</h3>
                 <p className="legal-section-text">{t.legalNotice.commercial.description}</p>
+              </section>
+
+              <section className="legal-section">
+                <h3 className="legal-section-title">{t.legalNotice.fundraising.title}</h3>
+                <p className="legal-section-text">{t.legalNotice.fundraising.description}</p>
+                <p className="legal-section-text">
+                  <a
+                    href="https://info.tiltify.com/support/solutions/articles/43000045885-what-are-the-fees-"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="legal-link"
+                  >
+                    {t.legalNotice.fundraising.feesLink}
+                  </a>
+                </p>
               </section>
             </div>
           </div>
