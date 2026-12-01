@@ -161,9 +161,9 @@
   box-shadow: 0 4px 15px rgba(145, 70, 255, 0.3);
 }
 
-.hero-live-link-kick {
-  background-color: #00e701;
-  box-shadow: 0 4px 15px rgba(0, 231, 1, 0.25);
+.hero-live-link-youtube {
+  background-color: #ff0000;
+  box-shadow: 0 4px 15px rgba(255, 0, 0, 0.25);
 }
 
 .hero-live-link:hover {
@@ -172,9 +172,9 @@
   box-shadow: 0 6px 20px rgba(145, 70, 255, 0.5);
 }
 
-.hero-live-link-kick:hover {
-  background-color: #00c901;
-  box-shadow: 0 6px 20px rgba(0, 231, 1, 0.45);
+.hero-live-link-youtube:hover {
+  background-color: #cc0000;
+  box-shadow: 0 6px 20px rgba(255, 0, 0, 0.45);
 }
 
 .hero-content {
@@ -321,23 +321,23 @@
   width: 54px;
   height: 54px;
   padding: 0;
-  background-color: #00e701;
+  background-color: #ff0000;
   color: white;
   text-decoration: none;
   border-radius: 8px;
   transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
   transform: translateZ(0);
   will-change: transform;
-  box-shadow: 0 4px 15px rgba(0, 231, 1, 0.25);
+  box-shadow: 0 4px 15px rgba(255, 0, 0, 0.25);
 }
 
 .hero-cta-icon-button:hover {
-  background-color: #00c901;
+  background-color: #cc0000;
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 231, 1, 0.45);
+  box-shadow: 0 6px 20px rgba(255, 0, 0, 0.45);
 }
 
-.kick-icon {
+.youtube-icon {
   width: 24px;
   height: 24px;
 }

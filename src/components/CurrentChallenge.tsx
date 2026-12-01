@@ -29,27 +29,20 @@ export default function CurrentChallenge() {
               <span>{t.currentChallenge.ctaButton}</span>
             </a>
             <a
-              href="https://kick.com/miyuvalkyrie"
+              href="https://www.youtube.com/@MiyuValkyrie"
               target="_blank"
               rel="noopener noreferrer"
               className="challenge-cta-icon-button"
-              aria-label={t.a11y.kick}
-              title={t.a11y.kick}
+              aria-label={t.a11y.youtube}
+              title={t.a11y.youtube}
             >
               <svg
-                className="kick-icon"
-                viewBox="15 90 63 71"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
+                className="youtube-icon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
                 aria-hidden="true"
-                focusable="false"
               >
-                <path
-                  fillRule="evenodd"
-                  clipRule="evenodd"
-                  d="M15 90H38.5714V105.698H46.4286V97.8491H54.2857V90H77.8571V113.547H70V121.397H62.1429V129.246H70V137.095H77.8571V160.642H54.2857V152.793H46.4286V144.944H38.5714V160.642H15V90Z"
-                  fill="currentColor"
-                />
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
               </svg>
             </a>
           </div>

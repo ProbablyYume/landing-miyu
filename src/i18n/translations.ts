@@ -4,6 +4,7 @@ export type Language = "fr" | "en" | "es";
 export interface Translations {
   a11y: {
     kick: string;
+    youtube: string;
   };
   hero: {
     title: string;
@@ -13,7 +14,7 @@ export interface Translations {
     ctaButton: string;
     liveTitle: string;
     liveCta: string;
-    liveKickCta: string;
+    liveYouTubeCta: string;
     showLiveEmbed: string;
     closeLiveEmbed: string;
   };
@@ -101,6 +102,7 @@ export const translations: Record<Language, Translations> = {
   fr: {
     a11y: {
       kick: "Kick",
+      youtube: "YouTube",
     },
     hero: {
       title: "MiyuValkyrie",
@@ -110,7 +112,7 @@ export const translations: Record<Language, Translations> = {
       ctaButton: "Ma chaîne",
       liveTitle: "MiyuValkyrie est en direct",
       liveCta: "Ouvrir sur Twitch",
-      liveKickCta: "Voir sur Kick",
+      liveYouTubeCta: "Voir sur YouTube",
       showLiveEmbed: "Voir le live",
       closeLiveEmbed: "Fermer le live",
     },
@@ -204,6 +206,7 @@ export const translations: Record<Language, Translations> = {
   en: {
     a11y: {
       kick: "Kick",
+      youtube: "YouTube",
     },
     hero: {
       title: "MiyuValkyrie",
@@ -213,7 +216,7 @@ export const translations: Record<Language, Translations> = {
       ctaButton: "My channel",
       liveTitle: "MiyuValkyrie is live",
       liveCta: "Open on Twitch",
-      liveKickCta: "Watch on Kick",
+      liveYouTubeCta: "Watch on YouTube",
       showLiveEmbed: "Watch live",
       closeLiveEmbed: "Close live stream",
     },
@@ -307,6 +310,7 @@ export const translations: Record<Language, Translations> = {
   es: {
     a11y: {
       kick: "Kick",
+      youtube: "YouTube",
     },
     hero: {
       title: "MiyuValkyrie",
@@ -316,7 +320,7 @@ export const translations: Record<Language, Translations> = {
       ctaButton: "Mi canal",
       liveTitle: "MiyuValkyrie está en directo",
       liveCta: "Abrir en Twitch",
-      liveKickCta: "Ver en Kick",
+      liveYouTubeCta: "Ver en YouTube",
       showLiveEmbed: "Ver directo",
       closeLiveEmbed: "Cerrar directo",
     },
